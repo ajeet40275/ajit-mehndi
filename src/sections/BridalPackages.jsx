@@ -1,12 +1,16 @@
 import { useState, useRef, useEffect } from 'react';
 import { businessData } from '../data/businessData';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 export default function BridalPackages() {
   const [favorites, setFavorites] = useState({});
   const [mobileActiveIndex, setMobileActiveIndex] = useState(0);
   const mobileCarouselRef = useRef(null);
 
-  const packages = businessData.bridalPackages;
+  const packages = businessData.bridalPackages.map((pkg) => ({
+    ...pkg,
+    image: homepageImageOverrides.bridalPackages[pkg.id] || pkg.image,
+  }));
 
   const toggleFavorite = (pkgId, e) => {
     e.preventDefault();
@@ -61,7 +65,7 @@ export default function BridalPackages() {
             <span className="text-2xl sm:text-3xl lg:text-4xl" role="img" aria-label="flower">
               🌸
             </span>
-            <span>Bridal Premium Packages</span>
+            <span>Bridal Stories, Beautifully Crafted</span>
           </h2>
 
           {/* Thin Champagne Divider */}
@@ -69,7 +73,7 @@ export default function BridalPackages() {
 
           {/* Supporting Description */}
           <p className="mt-4 text-sm sm:text-base md:text-[17px] text-[#8A817E] leading-relaxed font-sans max-w-[540px] mx-auto">
-            Choose the package that matches your dream bridal look.
+            Select an experience shaped around your celebration, your style, and the memories you want to carry.
           </p>
         </div>
 

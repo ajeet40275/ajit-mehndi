@@ -1,5 +1,6 @@
 import { MessageCircle, Calendar, Sparkles } from 'lucide-react';
 import { finalCtaData } from '../data/finalCtaData';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 /**
  * Section 10 - Part 1: Cinematic Final Call-To-Action
@@ -16,7 +17,7 @@ export default function FinalCtaSection({ onNavigateContact }) {
       {/* Background Bridal Photograph */}
       <div className="absolute inset-0 z-0">
         <img
-          src={finalCtaData.bgImage}
+          src={homepageImageOverrides.finalCtaBackground}
           alt="Royal Indian bride adorned in traditional wedding lehenga and intricate bridal mehndi"
           className="w-full h-full object-cover object-center transform scale-105 transition-transform duration-1000 ease-out"
           loading="lazy"

@@ -7,18 +7,18 @@
 export const aboutContent = {
   // Section One: The Guiding Hands
   foundersSection: {
-    eyebrow: 'MEET OUR CO-FOUNDERS',
-    heading: 'The Guiding Hands',
+    eyebrow: 'MEET THE CREATIVE HANDS',
+    heading: 'The Hands Behind the Stories',
     intro:
       'Behind every beautiful design is a commitment to artistry, care, and personal attention. Our team brings creativity and dedication to every celebration, helping each client find a mehndi style that feels uniquely theirs.',
     coFounders: [
       {
         id: 'co-founder-1',
-        name: 'Vikash Kumar',
+        name: 'Ajeet Nayak',
         role: 'Founder & Master Artist',
         initials: 'V',
         image: null, // Supports genuine profile photograph if supplied
-        bio: 'Leading bridal mehndi artistry in Jaipur with deep reverence for Rajasthani, Marwadi, and contemporary henna craftsmanship.',
+        bio: 'Guiding every design with a love for Indian heritage, fine mehandi detail, and contemporary bridal storytelling in Bahadurgarh.',
       },
       {
         id: 'co-founder-2',
@@ -34,7 +34,7 @@ export const aboutContent = {
   // Section Two: Brand Promise
   promiseSection: {
     eyebrow: 'OUR BLESSING & PROMISE',
-    heading: 'Purity. Quality. Honesty.',
+    heading: 'Made with Purity, Patience, and Purpose',
     text:
       'We believe every mehndi experience should be built on care, quality, and honesty. From understanding your preferences to creating your chosen design, we aim to make every celebration feel personal, memorable, and beautifully crafted.',
     icon: 'shield-check',
@@ -43,7 +43,7 @@ export const aboutContent = {
   // Section Three: Special Thanks & CTAs
   gratitudeSection: {
     eyebrow: 'SPECIAL THANKS',
-    heading: 'With heartfelt gratitude',
+    heading: 'With Gratitude for Every Story Shared',
     text:
       'We are grateful to the people who continue to encourage our journey and inspire us to create with care. Their support reminds us of the value of trust, creativity, and meaningful connections.',
     // Configurable gratitude acknowledgements

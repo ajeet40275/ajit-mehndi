@@ -1,8 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { businessData } from '../data/businessData';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 export default function SacredMehndiJourney() {
-  const { sacredJourneyData } = businessData;
+  const sacredJourneyData = {
+    ...businessData.sacredJourneyData,
+    steps: businessData.sacredJourneyData.steps.map((step) => ({
+      ...step,
+      image: homepageImageOverrides.journeySteps[step.id] || step.image,
+    })),
+  };
   const timelineRef = useRef(null);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [visibleSteps, setVisibleSteps] = useState({});
@@ -137,8 +144,8 @@ export default function SacredMehndiJourney() {
                 id="sacred-journey-heading"
                 className="font-serif font-normal text-[#1E3B2B] text-3xl sm:text-4xl md:text-5xl lg:text-[52px] leading-[1.08] tracking-tight"
               >
-                Our Sacred <br className="hidden sm:inline" />
-                Mehndi Journey
+                The Ritual Behind <br className="hidden sm:inline" />
+                Beautiful Mehandi
               </h2>
 
               {/* Gold Floral Ornamental Divider */}

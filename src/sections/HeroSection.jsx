@@ -56,7 +56,7 @@ export default function HeroSection() {
   return (
     <section
       id="home"
-      aria-label="Welcome to Vikash Mehndi Art"
+      aria-label="Welcome to Vikas Mehandi Art"
       className="relative min-h-[100svh] w-full flex items-center justify-start overflow-hidden bg-[#3A1017]"
     >
       {/* =========================================================================
@@ -148,9 +148,9 @@ export default function HeroSection() {
 
           {/* Main Editorial Serif Heading */}
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] leading-[1.04] sm:leading-[1.02] tracking-tight font-serif text-[#F5EEE6]">
-            Tradition Woven With{' '}
+            Stories Drawn in{' '}
             <span className="italic font-serif text-[#C5A15A] block sm:inline">
-              Elegance
+              Henna
             </span>
           </h1>
 

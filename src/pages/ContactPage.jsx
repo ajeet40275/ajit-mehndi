@@ -25,7 +25,7 @@ export default function ContactPage({ onNavigateHome }) {
 
         {/* Main Heading */}
         <h1 className="font-serif font-normal text-[#421019] text-3xl sm:text-4xl md:text-[38px] tracking-tight mt-2.5 leading-[1.15]">
-          Bookings & Enquiries
+          Let’s Create Something Meaningful
         </h1>
 
         {/* Decorative Gold Heart Divider */}
@@ -33,7 +33,7 @@ export default function ContactPage({ onNavigateHome }) {
 
         {/* Supporting Description (max-width ~450px as per spec) */}
         <p className="font-sans text-xs sm:text-sm text-[#716A67] mt-3 max-w-[450px] mx-auto leading-relaxed">
-          Connect directly with Vikash Mehndi Art for bridal bookings, event dates, and availability in Jaipur.
+          Tell us about your celebration and let Ajeet Nayak shape a mehandi experience around your story, style, and date.
         </p>
       </header>
 

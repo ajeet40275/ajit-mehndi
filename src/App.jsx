@@ -69,8 +69,16 @@ export default function App() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } else {
       setCurrentPage('home');
-      window.history.pushState(null, '', '#home');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const homeTarget = category === '#testimonials' ? '#testimonials' : '#home';
+      window.history.pushState(null, '', homeTarget);
+
+      if (homeTarget === '#testimonials') {
+        window.setTimeout(() => {
+          document.querySelector('#testimonials')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 0);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
     }
   }, []);
 

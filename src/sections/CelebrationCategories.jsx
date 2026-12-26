@@ -1,5 +1,6 @@
 import { useRef, useState, useEffect } from 'react';
 import { businessData } from '../data/businessData';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 export default function CelebrationCategories({ onNavigateGallery }) {
   const carouselRef = useRef(null);
@@ -37,7 +38,10 @@ export default function CelebrationCategories({ onNavigateGallery }) {
     });
   };
 
-  const categories = businessData.celebrationCategories;
+  const categories = businessData.celebrationCategories.map((category) => ({
+    ...category,
+    image: homepageImageOverrides.celebrationCategories[category.id] || category.image,
+  }));
 
   const handleCategoryClick = (categoryTitle) => {
     if (onNavigateGallery) {
@@ -60,10 +64,10 @@ export default function CelebrationCategories({ onNavigateGallery }) {
             id="celebration-categories-heading"
             className="font-serif italic font-normal text-[#3A1017] text-[28px] sm:text-3xl md:text-[44px] lg:text-[48px] leading-tight tracking-tight px-2"
           >
-            Mehndi For Every Celebration
+            Designs for Every Beautiful Beginning
           </h2>
           <p className="mt-2.5 text-xs sm:text-sm text-[#847976] max-w-md mx-auto font-sans">
-            Click any celebration style to explore matching designs in our gallery
+            Explore the moods, motifs, and details that make your celebration uniquely yours.
           </p>
         </div>
 

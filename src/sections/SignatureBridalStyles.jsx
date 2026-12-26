@@ -1,8 +1,12 @@
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { signatureStylesData } from '../data/signatureBridalStyles';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 export default function SignatureBridalStyles() {
-  const styles = signatureStylesData;
+  const styles = signatureStylesData.map((style) => ({
+    ...style,
+    image: homepageImageOverrides.signatureStyles[style.id] || style.image,
+  }));
   const carouselRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
@@ -209,7 +213,7 @@ export default function SignatureBridalStyles() {
                     </a>
 
                     <span className="text-[11px] text-[#D6B777] font-serif italic">
-                      Jaipur Studio
+                      Bahadurgarh Studio
                     </span>
                   </div>
                 </div>

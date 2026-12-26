@@ -8,11 +8,11 @@ import { businessData } from './businessData';
  */
 export const finalCtaData = {
   bgImage: cinematicBridalBg,
-  eyebrow: 'YOUR BESPOKE BRIDAL EXPERIENCE',
-  headingPrimary: 'Let us adorn your hands with',
-  headingItalic: 'stories that linger for a lifetime.',
+  eyebrow: 'YOUR BESPOKE MEHANDI EXPERIENCE',
+  headingPrimary: 'Wear your story in',
+  headingItalic: 'every graceful line.',
   description:
-    'From our studio in Raja Park to destination palaces across Rajasthan, our artisanal mehndi blends timeless heritage motifs with personalised bridal narratives.',
+    'From our studio in Bahadurgarh to destination venues across Haryana and beyond, our artisanal mehandi blends timeless heritage motifs with personalised bridal narratives.',
   bookButtonText: 'Book an Appointment',
   bookButtonHref: '#contact',
   whatsappButtonText: 'WhatsApp Enquiry',
@@ -23,12 +23,12 @@ export const finalCtaData = {
 export const footerData = {
   logo: {
     image: vikashLogoGold,
-    alt: 'Vikash Mehndi Art - Luxury Monogram Emblem',
+    alt: 'Vikas Mehandi Art - Luxury Monogram Emblem',
     title: 'VIKASH MEHNDI ART',
     subtitle: 'BRIDAL ATELIER · JAIPUR',
   },
   description:
-    'Dedicated to the ancient ritual of bridal adornment, blending classical Marwadi intricacy with contemporary grace. Handcrafted organic henna stains designed to honour love stories across Rajasthan and beyond.',
+    'Dedicated to the ancient ritual of bridal adornment, blending classical Marwadi intricacy with contemporary grace. Handcrafted organic henna stains designed to honour love stories across Haryana and beyond.',
   navigation: [
     { label: 'Atelier Story', href: '#about' },
     { label: 'Bridal Collections', href: '#bridal-packages' },
@@ -40,17 +40,17 @@ export const footerData = {
   policies: [
     { label: 'Booking & Advance Policy', href: '#booking-policy', note: 'Advance amount is non-refundable.' },
     { label: '100% Organic Henna Guarantee', href: '#henna-purity', note: 'Pure Rajasthani leaves, chemical-free.' },
-    { label: 'On-Location Bridal Services', href: '#travel-policy', note: 'Available across Jaipur & destination venues.' },
+    { label: 'On-Location Bridal Services', href: '#travel-policy', note: 'Available across Haryana & destination venues.' },
   ],
   contact: {
     primaryPhone: businessData.contact.primaryPhone,
     secondaryPhone: businessData.contact.secondaryPhone,
     whatsappUrl: businessData.contact.whatsappUrl,
     address: businessData.contact.address,
-    cityState: 'Raja Park, Jaipur, Rajasthan 302004',
+    cityState: 'Main Bazaar, Bahadurgarh, Haryana 124507',
     instagram: businessData.contact.instagram,
     instagramUrl: businessData.contact.instagramUrl,
   },
-  copyrightText: 'Vikash Mehndi Art. All rights reserved. Handcrafted in Jaipur, Rajasthan.',
+  copyrightText: 'Vikas Mehandi Art. All rights reserved. Handcrafted in Bahadurgarh, Haryana.',
   tagline: 'Artistry in Every Stroke · Elegance in Every Shade',
 };

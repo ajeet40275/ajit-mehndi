@@ -28,7 +28,7 @@ export default function VikashPromise() {
           {/* Eyebrow Label */}
           <span className="text-[8.5px] sm:text-[10px] lg:text-[11px] font-semibold tracking-[0.28em] uppercase text-[#D1A653] font-sans inline-flex items-center gap-2 sm:gap-2.5">
             <span className="w-4 sm:w-6 h-[1px] bg-[#D1A653]/60 inline-block" aria-hidden="true" />
-            <span>— THE VIKASH PROMISE —</span>
+            <span>— THE AJEET NAYAK PROMISE —</span>
             <span className="w-4 sm:w-6 h-[1px] bg-[#D1A653]/60 inline-block" aria-hidden="true" />
           </span>
 
@@ -37,8 +37,8 @@ export default function VikashPromise() {
             id="vikash-promise-heading"
             className="font-serif italic font-normal text-[#702632] text-[26px] sm:text-4xl md:text-5xl lg:text-[60px] leading-[1.12] tracking-tight mt-3.5 sm:mt-4 mb-4 sm:mb-5 px-2"
           >
-            Crafted For Your
-            <br className="hidden sm:inline" /> Most Important Day
+            Made With Care For
+            <br className="hidden sm:inline" /> Your Most Meaningful Moments
           </h2>
 
           {/* Delicate Ornamental Gold Divider */}

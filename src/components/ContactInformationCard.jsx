@@ -66,6 +66,19 @@ export default function ContactInformationCard() {
           </div>
         </div>
 
+        {/* Block C: Email */}
+        <div className="flex flex-col space-y-1.5">
+          <span className="text-[10px] sm:text-[11px] font-sans font-semibold uppercase tracking-[0.2em] text-[#716A67]">
+            EMAIL
+          </span>
+          <a
+            href={`mailto:${contact.email}`}
+            className="font-serif text-base sm:text-lg text-[#421019] hover:text-[#6E202C] hover:underline underline-offset-4 font-semibold break-all"
+          >
+            {contact.email}
+          </a>
+        </div>
+
         {/* Block B: Studio Address */}
         <div className="flex flex-col space-y-1.5">
           <span className="text-[10px] sm:text-[11px] font-sans font-semibold uppercase tracking-[0.2em] text-[#716A67]">
@@ -100,6 +113,19 @@ export default function ContactInformationCard() {
             {policies.advancePayment}
           </p>
         </div>
+      </div>
+
+      <div className="mt-8 overflow-hidden rounded-xl border border-[#EADCC5] bg-white">
+        <iframe
+          src={contact.mapEmbedUrl}
+          title="Vikas Mehandi Art location on Google Maps"
+          width="600"
+          height="450"
+          style={{ border: 0, width: '100%' }}
+          allowFullScreen=""
+          loading="lazy"
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
       </div>
     </div>
   );

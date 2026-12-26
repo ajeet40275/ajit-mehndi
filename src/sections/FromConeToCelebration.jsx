@@ -2,9 +2,14 @@ import { useEffect, useRef, useState } from 'react';
 import { Phone, MessageCircle, Calendar, Sparkles } from 'lucide-react';
 import { coneToCelebrationData } from '../data/coneToCelebrationData';
 import { businessData } from '../data/businessData';
+import { homepageImageOverrides } from '../data/homepageImageOverrides';
 
 export default function FromConeToCelebration() {
-  const { occasions, cta } = coneToCelebrationData;
+  const occasions = coneToCelebrationData.occasions.map((occasion) => ({
+    ...occasion,
+    image: homepageImageOverrides.occasions[occasion.id] || occasion.image,
+  }));
+  const { cta } = coneToCelebrationData;
   const timelineRef = useRef(null);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [activeStepIndex, setActiveStepIndex] = useState(0);
@@ -227,7 +232,7 @@ export default function FromConeToCelebration() {
                       {/* Direct WhatsApp Enquiry Link */}
                       <div className={`pt-2 ${isOdd ? 'text-left' : 'text-left md:text-right'}`}>
                         <a
-                          href={`https://wa.me/919351260318?text=${encodeURIComponent(occasion.whatsappEnquiryText)}`}
+                          href={`https://wa.me/917310817906?text=${encodeURIComponent(occasion.whatsappEnquiryText)}`}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="inline-flex items-center gap-2 text-xs font-semibold tracking-wider uppercase text-[#C6A05C] hover:text-[#F7E9D8] transition-colors group"
@@ -261,9 +266,9 @@ export default function FromConeToCelebration() {
                       <div className="absolute inset-0 bg-gradient-to-t from-[#3D0E16] via-transparent to-transparent opacity-60 pointer-events-none" />
                       <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-[11px] text-[#F7E9D8] font-sans">
                         <span className="tracking-widest uppercase font-medium text-[#C6A05C]">
-                          Vikash Mehndi Art
+                          Ajeet Nayak Mehandi Art
                         </span>
-                        <span className="text-[#B9A09A]">Jaipur, Rajasthan</span>
+                        <span className="text-[#B9A09A]">Bahadurgarh, Haryana</span>
                       </div>
                     </div>
                   </div>
@@ -313,7 +318,7 @@ export default function FromConeToCelebration() {
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
                 {/* Primary WhatsApp Action */}
                 <a
-                  href={`https://wa.me/919351260318?text=${encodeURIComponent(cta.whatsappMessage)}`}
+                          href={`https://wa.me/917310817906?text=${encodeURIComponent(cta.whatsappMessage)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-full bg-[#C6A05C] text-[#102F28] font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider hover:bg-[#F7E9D8] transition-colors shadow-lg hover:shadow-xl"
@@ -339,7 +344,7 @@ export default function FromConeToCelebration() {
                   Advance Booking Essential
                 </span>
                 <span>•</span>
-                <span>Raja Park Studio & On-Location Travel</span>
+                <span>Bahadurgarh Studio & On-Location Travel</span>
                 <span>•</span>
                 <span className="inline-flex items-center gap-1.5">
                   <Phone className="w-3.5 h-3.5 text-[#C6A05C]" />

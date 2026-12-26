@@ -3,11 +3,16 @@ import { X } from 'lucide-react';
 import { businessData } from '../data/businessData';
 import { galleryImages } from '../data/galleryImages';
 
+const feetImages = import.meta.glob('../assets/images/feet/*.jpeg', {
+  eager: true,
+  import: 'default',
+});
+
 const services = [
   { name: 'Bridal', folder: 'bridal' },
   { name: 'Traditional', folder: 'Traditional' },
   { name: 'Portrait', folder: 'Portrait' },
-  { name: 'Engagement', folder: 'Engagement' },
+  { name: 'Feet', folder: 'feet' },
   { name: 'Festival', folder: 'Festival' },
   { name: 'Guest', folder: 'Guest' },
   { name: 'Custom', folder: 'Custom' },
@@ -16,19 +21,30 @@ const services = [
 export default function ServicesPage({ onNavigateHome }) {
   const [selectedService, setSelectedService] = useState(null);
 
+  const getServiceImages = (service) => {
+    if (service.folder === 'feet') {
+      return Object.values(feetImages).map((src, index) => ({
+        src,
+        alt: `Feet mehndi design, image ${index + 1}`,
+      }));
+    }
+
+    return galleryImages.filter((img) =>
+      img.category.toLowerCase().includes(service.folder.toLowerCase()),
+    );
+  };
+
   const openPopup = (service) => {
     setSelectedService({
       ...service,
-      images: galleryImages
-        .filter((img) => img.category.toLowerCase().includes(service.folder.toLowerCase()))
-        .slice(0, 4),
+      images: getServiceImages(service).slice(0, 4),
     });
   };
 
   return (
     <div className="min-h-screen bg-white py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-4xl font-serif text-center text-[#541820] mb-12">Our Services</h1>
+        <h1 className="text-4xl font-serif text-center text-[#541820] mb-12">Mehandi Experiences for Every Occasion</h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {services.map((service) => (
             <button
@@ -38,8 +54,8 @@ export default function ServicesPage({ onNavigateHome }) {
             >
               <div className="aspect-[4/3] bg-[#F5EEE6]">
                 {/* Simplified: using first image from gallery as placeholder */}
-                <img 
-                  src={galleryImages.find(img => img.category.toLowerCase().includes(service.folder.toLowerCase()))?.src || ''} 
+                <img
+                  src={getServiceImages(service)[0]?.src || ''}
                   alt={service.name}
                   className="w-full h-full object-cover"
                 />

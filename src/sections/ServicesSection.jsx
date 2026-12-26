@@ -9,10 +9,10 @@ export default function ServicesSection() {
             Artistry & Specialisations
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-[#3A1017] mt-1">
-            Our Mehndi Services
+            The Art We Bring to Your Celebration
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#382326]/80 font-sans max-w-xl mx-auto">
-            Traditional Rajasthani precision and contemporary bridal styles tailored for your celebration in Jaipur.
+            From delicate feet designs to full bridal storytelling, every service is shaped with patience, precision, and a personal touch in Bahadurgarh.
           </p>
         </div>
 

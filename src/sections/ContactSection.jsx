@@ -11,10 +11,10 @@ export default function ContactSection() {
             Get in Touch
           </span>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#3A1017] mt-1">
-            Bookings & Enquiries
+            Let’s Create Something Meaningful
           </h2>
           <p className="mt-2 text-sm text-[#382326]/80 font-sans max-w-md mx-auto">
-            Connect directly with Vikash Mehndi Art for bridal bookings, event dates, and availability in Jaipur.
+            Connect with Ajeet Nayak for bridal bookings, event dates, and availability in Bahadurgarh.
           </p>
         </div>
 

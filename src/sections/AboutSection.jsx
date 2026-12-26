@@ -21,7 +21,7 @@ export default function AboutSection({ onBookConsultation }) {
             — OUR STORY —
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-normal text-[#4A101A] mt-2">
-            About Vikash Mehndi Art
+            About Ajeet Nayak
           </h2>
           <HeartDivider />
         </div>
@@ -31,10 +31,10 @@ export default function AboutSection({ onBookConsultation }) {
             "Preserving centuries of Rajasthani henna traditions while curating contemporary, bespoke designs for the modern bride."
           </p>
           <p className="text-xs sm:text-sm text-[#77706C] leading-relaxed font-sans">
-            Based in {businessData.contact.address}, Vikash Mehndi Art delivers intricate hand-drawn mehndi artistry across Rajasthan and destination weddings worldwide. Specialising in fine Marwadi jali, bridal portraiture, intricate wrist cuffs, and sacred motifs.
+            Based in {businessData.contact.address}, Ajeet Nayak creates intricate hand-drawn mehandi for brides and families across Haryana and destination celebrations beyond. Every design balances heritage, individuality, and graceful detail.
           </p>
           <div className="pt-3 flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-4 text-xs font-sans text-[#4A101A] font-medium border-t border-[#E9D8B8]/40">
-            <span>📍 Raja Park, Jaipur</span>
+            <span>📍 Bahadurgarh, Haryana</span>
             <span className="text-[#D0AC6B]">·</span>
             <span>🌿 100% Organic Henna Stains</span>
             <span className="text-[#D0AC6B]">·</span>

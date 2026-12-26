@@ -68,7 +68,7 @@ export default function BookingEnquiryForm() {
    */
   const buildEnquiryBody = () => {
     const lines = [
-      'Hello Vikash Mehndi Art,',
+      'Hello Ajeet Nayak,',
       '',
       'I would like to enquire about a mehndi booking.',
       '',
@@ -127,7 +127,7 @@ export default function BookingEnquiryForm() {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: "54bb0a76-05cf-4d70-b95a-7b380dabd242",
+          access_key: "92276784-47c8-4e09-ad9b-4d9a3f1f7ee3",
           subject: `Mehndi Booking Enquiry — ${formData.fullName.trim()}`,
           message: buildEnquiryBody(),
         }),
@@ -164,7 +164,7 @@ export default function BookingEnquiryForm() {
       return;
     }
 
-    const phone = businessData.contact.whatsappInternational || '919351260318';
+    const phone = businessData.contact.whatsappInternational || '917310817906';
     const body = buildEnquiryBody();
     const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(body)}`;
 
@@ -310,7 +310,7 @@ export default function BookingEnquiryForm() {
               name="location"
               value={formData.location}
               onChange={handleChange}
-              placeholder="e.g. Raja Park Jaipur / Hotel Fairmont"
+              placeholder="e.g. Main Bazaar Bahadurgarh / Hotel venue"
               className="w-full px-4 py-2.5 rounded-lg bg-[#F8F3EC]/50 border border-[#EADCC5] text-sm text-[#382329] placeholder-[#847976]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#C5A15A] transition-colors"
             />
           </div>

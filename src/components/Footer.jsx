@@ -1,6 +1,6 @@
 import { Phone, Instagram, MapPin, Clock, ShieldCheck, ChevronRight, MessageCircle } from 'lucide-react';
 import { footerData } from '../data/finalCtaData';
-import logo from '../assets/images/Logo/c39ad922-2908-43a4-bbb7-47d652f847cd-removebg-preview.png';
+import logo from '../assets/images/Logo/image.png';
 
 /**
  * Section 10 - Part 2: Premium Dark Burgundy Website Footer
@@ -31,11 +31,11 @@ export default function Footer() {
             <a
               href="#home"
               className="group inline-flex items-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] rounded-lg p-1 -m-1"
-              aria-label="Vikash Mehndi Art - Return to top"
+              aria-label="Ajeet Nayak Mehandi Art - Return to top"
             >
               <img
                 src={logo}
-                alt="Vikash Bridal Mehndi logo"
+                alt="Vikas Mehandi Art logo"
                 className="w-28 h-28 sm:w-36 sm:h-36 object-contain"
                 loading="lazy"
               />
@@ -139,7 +139,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-white/5 border border-[#D4AF37]/30 hover:border-[#D4AF37] hover:bg-white/10 text-xs text-[#FFF8F0] transition-all duration-200 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37]"
-                aria-label={`Follow Vikash Mehndi Art on Instagram @${footerData.contact.instagram}`}
+                aria-label={`Follow Vikas Mehandi Art on Instagram @${footerData.contact.instagram}`}
               >
                 <Instagram className="w-3.5 h-3.5 text-[#E5C988]" aria-hidden="true" />
                 <span>@{footerData.contact.instagram}</span>

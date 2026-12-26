@@ -116,7 +116,7 @@ export default function WordsFromOurBrides() {
             id="words-from-our-brides-heading"
             className="font-serif italic font-normal text-[#70212D] text-[27px] sm:text-4xl md:text-5xl lg:text-[60px] leading-[1.14] tracking-tight mb-4 px-2"
           >
-            Words From Our Brides
+            Love, Drawn into Memories
           </h2>
 
           {/* Decorative Divider with Central Diamond */}
@@ -137,8 +137,10 @@ export default function WordsFromOurBrides() {
 
           {/* "Share your experience" Functional Button */}
           <div className="mb-10 sm:mb-16 lg:mb-20">
-            <a
-              href={shareUrl}
+              <a
+                href={shareUrl}
+                target="_blank"
+                rel="noopener noreferrer"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 sm:gap-2.5 px-4 sm:px-5 py-2.5 sm:py-3 rounded-md bg-[#70212D] text-[#FFFCF7] hover:bg-[#581822] text-[11px] sm:text-xs md:text-[13px] font-sans font-medium tracking-wide transition-all duration-200 shadow-sm hover:shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D2AD6C] focus-visible:ring-offset-2 focus-visible:ring-offset-[#FFFCF7]"

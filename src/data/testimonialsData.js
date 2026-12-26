@@ -11,9 +11,9 @@
 export const testimonialsData = [
   {
     id: 'testimonial-1',
-    name: 'Mariam Ahmed',
+    name: 'Riya Malhotra',
     quote:
-      'Perfectly elegant and incredibly neat. The design looked stunning, and I received so many compliments.',
+      'Ajeet understood exactly what I wanted and created such graceful bridal mehandi. The detailing was beautiful and so neatly done.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -22,9 +22,9 @@ export const testimonialsData = [
   },
   {
     id: 'testimonial-2',
-    name: 'Fatima Noor',
+    name: 'Simran Kaur',
     quote:
-      'The mehndi was intricate, graceful, and beautifully crafted. The entire experience felt special from beginning to end.',
+      'The whole experience was warm and effortless. My full-hand design had lovely flow, rich colour, and all the personal details I asked for.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -33,9 +33,9 @@ export const testimonialsData = [
   },
   {
     id: 'testimonial-3',
-    name: 'Anaya Rizvi',
+    name: 'Neha Saini',
     quote:
-      'Loved the personalised design. Every little detail felt thoughtful, and the final result was beautiful.',
+      'I loved how thoughtfully my story was included in the design. The motifs felt personal, elegant, and perfect for my wedding day.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -44,9 +44,9 @@ export const testimonialsData = [
   },
   {
     id: 'testimonial-4',
-    name: 'Aisha Sharma',
+    name: 'Priya Arora',
     quote:
-      'The patterns were delicate and detailed. The design suited my outfit perfectly and made the occasion even more memorable.',
+      'The patterns complemented my outfit beautifully. The fine lines and delicate florals made the entire look feel complete.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -55,9 +55,9 @@ export const testimonialsData = [
   },
   {
     id: 'testimonial-5',
-    name: 'Meera Kapoor',
+    name: 'Kavya Bansal',
     quote:
-      'Beautiful artistry and such lovely attention to detail. I was delighted with how the mehndi turned out.',
+      'Beautiful artistry with excellent attention to detail. The design was comfortable, elegant, and even more gorgeous after the colour developed.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -66,9 +66,9 @@ export const testimonialsData = [
   },
   {
     id: 'testimonial-6',
-    name: 'Sana Khan',
+    name: 'Anjali Dahiya',
     quote:
-      'The experience was smooth and enjoyable, and the design was exactly the kind of elegant mehndi I wanted.',
+      'A lovely and professional experience from start to finish. My mehandi was exactly the soft, detailed, and elegant style I had imagined.',
     roleLabel: 'CUSTOMER TESTIMONIAL',
     source: 'Direct Client Feedback',
     sourceUrl: null,
@@ -80,10 +80,11 @@ export const testimonialsData = [
 export const shareExperienceConfig = {
   buttonText: 'Share your experience',
   // Verified review destination or fallback to direct WhatsApp feedback channel
-  externalUrl: null, // Set to Google Business review URL once verified by business owner
-  whatsappNumber: '919351260318',
+  externalUrl:
+    'https://www.google.com/maps/place/Vikas+Mehandi+Art/@28.6897083,76.9290419,809m/data=!3m1!1e3!4m8!3m7!1s0x390d0947400db549:0x8aae0d53fc26434e!8m2!3d28.6897083!4d76.9316168!9m1!1b1!16s%2Fg%2F11njrx86kx?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
+  whatsappNumber: '917310817906',
   whatsappMessage:
-    'Hello Vikash Mehndi Art, I would love to share my experience with your mehndi service. Please let me know how I can submit my feedback.',
+    'Hello Ajeet Nayak, I would love to share my experience with your mehandi service. Please let me know how I can submit my feedback.',
 };
 
 /**

@@ -4,7 +4,7 @@
  */
 import { businessData } from '../data/businessData';
 
-export const WHATSAPP_PHONE = businessData?.contact?.whatsappInternational || '919351260318';
+export const WHATSAPP_PHONE = businessData?.contact?.whatsappInternational || '917310817906';
 
 /**
  * Maximum recommended designs in a single WhatsApp link before URL length warnings
@@ -85,7 +85,7 @@ export function buildWhatsAppMessage(selectedItems) {
     })
     .join('\n\n');
 
-  return `Hello Vikash Mehndi Art,\n\nI would like to enquire about these ${selectedItems.length} mehndi design${
+  return `Hello Ajeet Nayak,\n\nI would like to enquire about these ${selectedItems.length} mehandi design${
     selectedItems.length > 1 ? 's' : ''
   } from your gallery:\n\n${designList}\n\nPlease let me know the availability, pricing, and booking details for these designs.\n\nThank you.`;
 }

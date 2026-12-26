@@ -73,7 +73,7 @@ export default function GalleryPage({ defaultCategory = 'All Designs', onNavigat
         </span>
 
         <h1 className="font-serif font-normal text-[#541820] text-4xl sm:text-5xl md:text-6xl tracking-tight">
-          Vikash Mehndi Art Gallery
+          Ajeet Nayak Mehandi Gallery
         </h1>
         <p className="font-sans text-sm sm:text-base text-[#847976] mt-3.5 max-w-lg mx-auto leading-relaxed">
           Browse our extensive collection. Click any photo to view in large size, or tap the plus button (+) to add designs to your enquiry cart.

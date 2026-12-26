@@ -214,7 +214,7 @@ export default function SelectionCart({
             </button>
 
             <p className="text-[11px] text-center text-[#847976] font-sans leading-tight">
-              Includes direct links to all {itemCount} selected design photos in one prefilled message directly to Vikash Mehndi Art Jaipur.
+              Includes direct links to all {itemCount} selected design photos in one prefilled message directly to Ajeet Nayak in Bahadurgarh.
             </p>
           </div>
         </div>
