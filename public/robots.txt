@@ -1,6 +1,6 @@
-# robots.txt for Vikash Mehndi Art
+# robots.txt for Vikas Mehandi Art
 User-agent: *
 Allow: /
 
 # Sitemap configuration for search engines
-Sitemap: https://vikashmehndiart.com/sitemap.xml
+Sitemap: https://vikasmehandi.vercel.app/sitemap.xml
