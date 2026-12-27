@@ -31,6 +31,20 @@ import homeServiceFestival from '../assets/images/home-services/WhatsApp Image 2
 import homeServiceGuest from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.26.jpeg';
 import homeServiceCustom from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.24 (1).jpeg';
 
+import updatedHeroBridalOne from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.13.jpeg';
+import updatedHeroBridalTwo from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.13 (1).jpeg';
+import updatedHeroBridalThree from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.11.jpeg';
+import updatedHeroBridalFour from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.11 (1).jpeg';
+import updatedHeroFloralHands from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.40.24 (2).jpeg';
+import updatedHeroStoryHands from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.40.24 (1).jpeg';
+import updatedHeroCoupleOne from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.09 (2).jpeg';
+import updatedHeroCoupleTwo from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.11 (2).jpeg';
+import updatedHeroCoupleThree from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.09 (1).jpeg';
+import updatedHeroGroom from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.12 (2).jpeg';
+import updatedHeroFamily from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.07.jpeg';
+import updatedHeroGroupHands from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.06.jpeg';
+import updatedHeroTraditional from '../assets/images/updated-hero/WhatsApp Image 2026-12-27 at 13.38.08.jpeg';
+
 export const homepageImageOverrides = {
   celebrationCategories: {
     bridal: homeServiceBridal,
@@ -42,9 +56,9 @@ export const homepageImageOverrides = {
     custom: homeServiceCustom,
   },
   bridalPackages: {
-    'premium-bridal': packagePremium,
-    'signature-bridal': packageSignature,
-    'royal-bridal': packageRoyal,
+    'premium-bridal': updatedHeroBridalOne,
+    'signature-bridal': updatedHeroBridalTwo,
+    'royal-bridal': updatedHeroBridalThree,
   },
   journeySteps: {
     'divine-blessings': journeyStep1,
@@ -54,18 +68,18 @@ export const homepageImageOverrides = {
     'ready-for-beauty': journeyStep5,
   },
   signatureStyles: {
-    'style-customise-design': signatureCustom,
-    'style-arabic-design': signatureArabic,
-    'style-portrait-mehndi': signaturePortrait,
-    'style-storytelling-mehndi': signatureStorytelling,
-    'style-traditional-mehndi': signatureTraditional,
+    'style-customise-design': updatedHeroFloralHands,
+    'style-arabic-design': updatedHeroStoryHands,
+    'style-portrait-mehndi': updatedHeroBridalFour,
+    'style-storytelling-mehndi': updatedHeroBridalThree,
+    'style-traditional-mehndi': updatedHeroTraditional,
   },
   occasions: {
-    'bridal-celebration': categoryBridal,
-    'engagement-celebration': categoryEngagement,
-    'festival-celebration': categoryPortrait,
-    'groom-celebration': categoryFamily,
-    'family-celebration': categoryFamily,
+    'bridal-celebration': updatedHeroBridalFour,
+    'engagement-celebration': updatedHeroCoupleOne,
+    'festival-celebration': updatedHeroGroupHands,
+    'groom-celebration': updatedHeroGroom,
+    'family-celebration': updatedHeroFamily,
   },
   finalCtaBackground,
 };
