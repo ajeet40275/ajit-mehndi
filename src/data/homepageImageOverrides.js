@@ -68,8 +68,8 @@ export const homepageImageOverrides = {
     'ready-for-beauty': journeyStep5,
   },
   signatureStyles: {
-    'style-customise-design': updatedHeroFloralHands,
-    'style-arabic-design': updatedHeroStoryHands,
+    'style-customise-design': updatedHeroStoryHands,
+    'style-arabic-design': updatedHeroFloralHands,
     'style-portrait-mehndi': updatedHeroBridalFour,
     'style-storytelling-mehndi': updatedHeroBridalThree,
     'style-traditional-mehndi': updatedHeroTraditional,

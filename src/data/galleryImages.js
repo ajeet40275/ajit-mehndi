@@ -1,5 +1,5 @@
 const localImages = import.meta.glob(
-  '../assets/images/{bridal,Traditional,Portrait,feet,Festival,Guest,Custom}/*.jpeg',
+  '../assets/images/{bridal,Traditional,Portrait,feet,Festival,Guest,Custom,Engagement}/*.jpeg',
   { eager: true, import: 'default' },
 );
 
@@ -11,6 +11,7 @@ const categoryFolders = [
   { category: 'Festival', folders: ['Festival'] },
   { category: 'Guest', folders: ['Guest'] },
   { category: 'Custom', folders: ['Custom'] },
+  { category: 'Engagement', folders: ['Engagement'] },
 ];
 
 export const galleryCategories = [
@@ -22,6 +23,7 @@ export const galleryCategories = [
   'Festival',
   'Guest',
   'Custom',
+  'Engagement',
 ];
 
 export const galleryImages = categoryFolders.flatMap(({ category, folders }) => {
