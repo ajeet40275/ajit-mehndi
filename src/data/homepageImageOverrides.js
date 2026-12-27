@@ -23,15 +23,23 @@ import signatureTraditional from '../assets/images/homepage-replacements/signatu
 
 import finalCtaBackground from '../assets/images/homepage-replacements/final-cta-bg.png';
 
+import homeServiceBridal from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.25.jpeg';
+import homeServicePortrait from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.26 (1).jpeg';
+import homeServiceEngagement from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.25 (1).jpeg';
+import homeServiceTraditional from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.24.jpeg';
+import homeServiceFestival from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.25 (2).jpeg';
+import homeServiceGuest from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.26.jpeg';
+import homeServiceCustom from '../assets/images/home-services/WhatsApp Image 2026-12-27 at 00.05.24 (1).jpeg';
+
 export const homepageImageOverrides = {
   celebrationCategories: {
-    bridal: categoryBridal,
-    portrait: categoryPortrait,
-    engagement: categoryEngagement,
-    traditional: categoryTraditional,
-    festival: categoryFamily,
-    guest: categoryFamily,
-    custom: categoryCustom,
+    bridal: homeServiceBridal,
+    portrait: homeServicePortrait,
+    engagement: homeServiceEngagement,
+    traditional: homeServiceTraditional,
+    festival: homeServiceFestival,
+    guest: homeServiceGuest,
+    custom: homeServiceCustom,
   },
   bridalPackages: {
     'premium-bridal': packagePremium,
